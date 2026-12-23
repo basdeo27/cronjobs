@@ -1,0 +1,69 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//brentford-tickets//EN
+X-WR-CALNAME:Brentford ticket sales
+BEGIN:VEVENT
+UID:537fedb12d81401e2f80d58c5ccdb355a214a1d3@brentford-tickets
+DTSTAMP:20260101T000000Z
+DTSTART:20261130T140000Z
+DTEND:20261130T143000Z
+SUMMARY:On sale: Crystal Palace (H) tickets - All My Bees members
+DESCRIPTION:All My Bees members. Match: Sat 02 Jan 2027. https://www.brentfordfc.com/en/ticket-information
+END:VEVENT
+BEGIN:VEVENT
+UID:ba164ea4c56484e68a33a03a278bcde5c67b4150@brentford-tickets
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:Coming up Mon 30 Nov 14:00: Crystal Palace (H) tickets - All My Bees members
+DESCRIPTION:All My Bees members. Match: Sat 02 Jan 2027. https://www.brentfordfc.com/en/ticket-information
+END:VEVENT
+BEGIN:VEVENT
+UID:bda52eb353843ee75af6b34949d692bd6466fb42@brentford-tickets
+DTSTAMP:20260101T000000Z
+DTSTART:20261215T140000Z
+DTEND:20261215T143000Z
+SUMMARY:On sale: Hull City (H) tickets - All members\, Season Ticket Holders & Premium Seat Holders (up to six tickets per account)
+DESCRIPTION:All members\, Season Ticket Holders & Premium Seat Holders (up to six tickets per account). Match: Sun 10 Jan 2027. https://www.brentfordfc.com/en/ticket-information
+END:VEVENT
+BEGIN:VEVENT
+UID:3c7965a50ab02454155a6c55c1510c8df22bef5f@brentford-tickets
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Coming up Tue 15 Dec 14:00: Hull City (H) tickets - All members\, Season Ticket Holders & Premium Seat Holders (up to six tickets per account)
+DESCRIPTION:All members\, Season Ticket Holders & Premium Seat Holders (up to six tickets per account). Match: Sun 10 Jan 2027. https://www.brentfordfc.com/en/ticket-information
+END:VEVENT
+BEGIN:VEVENT
+UID:c1fdd09f66c1fba9fc8b36fb914ddbb417d82e52@brentford-tickets
+DTSTAMP:20260101T000000Z
+DTSTART:20261217T140000Z
+DTEND:20261217T143000Z
+SUMMARY:On sale: Brighton and Hove Albion (H) tickets - All My Bees members (+2 extra tickets)
+DESCRIPTION:All My Bees members (+2 extra tickets). Match: Mon 18 Jan 2027. https://www.brentfordfc.com/en/ticket-information
+END:VEVENT
+BEGIN:VEVENT
+UID:8bf8413bbf1005d8fd48d57a5343460a22f505e7@brentford-tickets
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Coming up Thu 17 Dec 14:00: Brighton and Hove Albion (H) tickets - All My Bees members (+2 extra tickets)
+DESCRIPTION:All My Bees members (+2 extra tickets). Match: Mon 18 Jan 2027. https://www.brentfordfc.com/en/ticket-information
+END:VEVENT
+BEGIN:VEVENT
+UID:f8dae50ffdcf35dbba1b3b1e0b343f231a38484b@brentford-tickets
+DTSTAMP:20260101T000000Z
+DTSTART:20261223T140000Z
+DTEND:20261223T143000Z
+SUMMARY:On sale: Everton (A) tickets - All members
+DESCRIPTION:All members. Match: Sun 24 Jan 2027. https://www.brentfordfc.com/en/ticket-information
+END:VEVENT
+BEGIN:VEVENT
+UID:20bd5b662064d959dc6cbd3e50520b6b9ab318ad@brentford-tickets
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Coming up Wed 23 Dec 14:00: Everton (A) tickets - All members
+DESCRIPTION:All members. Match: Sun 24 Jan 2027. https://www.brentfordfc.com/en/ticket-information
+END:VEVENT
+END:VCALENDAR
