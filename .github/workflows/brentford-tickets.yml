@@ -1,7 +1,7 @@
 name: Brentford ticket dates
 on:
   schedule:
-    - cron: "17 6,18 * * *"   # twice a day (UTC)
+    - cron: "17 6 * * *"   # daily (UTC)
   workflow_dispatch:
 permissions:
   contents: write
@@ -9,6 +9,9 @@ concurrency: ticket-calendar
 jobs:
   update:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ticketCalendar
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,7 +20,7 @@ jobs:
       - run: pip install requests beautifulsoup4
       - run: python brentford_tickets.py
         env:
-          USERS_JSON: ${{ secrets.USERS_JSON }}
+          USERS_JSON: ${{ secrets.TICKET_CALENDAR_USERS_JSON }}
       - run: |
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
